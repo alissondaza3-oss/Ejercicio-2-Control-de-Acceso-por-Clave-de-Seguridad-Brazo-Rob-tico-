@@ -1,0 +1,26 @@
+Algoritmo ValidacionBrazoRobotico
+	
+    Definir claveCorrecta, claveIngresada, intentos Como Entero
+	
+    claveCorrecta <- 1234
+    intentos <- 0
+	
+    Hacer
+        Escribir "Ingrese la clave de 4 dígitos:"
+        Leer claveIngresada
+		
+        intentos <- intentos + 1
+		
+        Si claveIngresada = claveCorrecta Entonces
+            Escribir "Acceso Concedido. Inicializando rutina del brazo robótico"
+        SiNo
+            Si intentos < 3 Entonces
+                Escribir "ERROR: Clave incorrecta. Intente nuevamente."
+            SiNo
+                Escribir "ALERTA: Número máximo de intentos alcanzado. SISTEMA BLOQUEADO"
+            FinSi
+        FinSi
+		
+    Mientras Que (claveIngresada <> claveCorrecta) Y (intentos < 3)
+	
+FinAlgoritmo
